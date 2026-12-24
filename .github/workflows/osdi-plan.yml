@@ -1,0 +1,22 @@
+name: OSDI Validate
+
+on:
+  pull_request:
+    paths:
+      - "**/*.yaml"
+      - "**/*.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate OSDI YAML (no secrets required)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate OSDI configuration
+        uses: xaclabs/osdi/actions/osdi-plan@v1
+        with:
+          version: latest
+          run_plan: "false"

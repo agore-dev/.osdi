@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://osdi.xaclabs.dev/schemas/osdi-config.schema.json
+# Repository declarations inherit organization.repo_defaults.
+
+repos:
+  core:
+    description: Core repository for agore-dev
+    homepage: https://github.com/agore-dev
+    topics:
+      - osdi
+    archived: false
+    owners:
+      - core
+    team_permissions:
+      agore-dev-core: maintain
