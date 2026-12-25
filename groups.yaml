@@ -1,13 +1,13 @@
-# yaml-language-server: $schema=https://osdi.xaclabs.dev/schemas/osdi-config.schema.json
+# yaml-language-server: $schema=https://osdi.cloud/schemas/osdi-config.schema.json
 # Organization structure and optional GitHub Team mapping.
 
 groups:
   core:
-    kind: team # committee | sig | wg | team
-    description: Core maintainers
+    kind: team
+    description: Core maintainers of the Agore ecosystem
     leads:
-      - maintainer
+      - yufeiminds
     members: []
     github_team:
       slug: agore-dev-core
-      privacy: closed # closed | secret
+      privacy: closed

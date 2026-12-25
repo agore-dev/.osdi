@@ -1,12 +1,75 @@
-# yaml-language-server: $schema=https://osdi.xaclabs.dev/schemas/osdi-config.schema.json
-# Repository declarations inherit organization.repo_defaults.
+# yaml-language-server: $schema=https://osdi.cloud/schemas/osdi-config.schema.json
+# Public repositories of agore-dev.
 
 repos:
-  core:
-    description: Core repository for agore-dev
-    homepage: https://github.com/agore-dev
+  agore:
+    description: Unified CLI and plugin manager for the Agore ecosystem
+    homepage: https://agore.dev
     topics:
-      - osdi
+      - agore
+      - cli
+      - ai-agents
+    archived: false
+    owners:
+      - core
+    team_permissions:
+      agore-dev-core: maintain
+
+  agore-eval:
+    description: Evaluation tool and framework for Agentic AI (LLM, Agent, SKILL, and MCP server evaluation)
+    homepage: https://agore.dev
+    topics:
+      - agore
+      - evaluation
+      - mcp
+    archived: false
+    owners:
+      - core
+    team_permissions:
+      agore-dev-core: maintain
+
+  agore-skill:
+    description: Tools to create and validate agent skills
+    homepage: https://agore.dev
+    topics:
+      - agore
+      - agent-skills
+    archived: false
+    owners:
+      - core
+    team_permissions:
+      agore-dev-core: maintain
+
+  agore.dev:
+    description: Website and documentation for Agore
+    homepage: https://agore.dev
+    topics:
+      - agore
+      - docs
+    archived: false
+    owners:
+      - core
+    team_permissions:
+      agore-dev-core: maintain
+
+  setup-agore:
+    description: GitHub Action to install and cache the Agore CLI and its plugins
+    homepage: https://agore.dev
+    topics:
+      - agore
+      - github-actions
+    archived: false
+    owners:
+      - core
+    team_permissions:
+      agore-dev-core: maintain
+
+  homebrew-tap:
+    description: Homebrew tap for Agore
+    homepage: https://agore.dev
+    topics:
+      - agore
+      - homebrew
     archived: false
     owners:
       - core
